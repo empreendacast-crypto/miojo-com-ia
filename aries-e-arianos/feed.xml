@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Áries &amp; Arianos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/aries-e-arianos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/aries-e-arianos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Acende a chama, ariano! Áries &amp; Arianos é o horóscopo do dia em podcast, feito pra quem nasceu pra começar, mas também merece respirar antes de acelerar. Todos os dias cedinho, às 5h, a Luna traz em cerca de 3 minutos a previsão de Áries para amor, trabalho, dinheiro, saúde e energia, com número e cor do dia e uma frase pra guardar. Roteiro original, entretenimento e autoconhecimento. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/2621982254969127/a3qxzxkn3io5hg47641pw0tn/capa-oficial-1400.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/2621982254969127/a3qxzxkn3io5hg47641pw0tn/capa-oficial-1400.jpg</url><title>Áries &amp; Arianos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/aries-e-arianos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Áries hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Horóscopo do dia de Áries para domingo, 20 de dezembro de 2026, com a Luna. Com a Lua em Touro, o tema é coragem com delicadeza: escuta no amor, bolso sem impulso, plano simples e descanso sem culpa. Número do dia: 21. Cor do dia: coral. Frase do dia: sua força fica maior quando você escolhe onde colocá-la. Acende a chama: todo dia cedinho, às 5h, em Áries &amp; Arianos. Referências dos temas: Click Vale do Ivaí, Portal do Signo e Spotted Maringá. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/1824959068810335/kcg7d25eyr23s6k3sswaa845/aries-hoje-2026-12-20.mp3" length="2646535" type="audio/mpeg"/>
+<guid isPermaLink="false">aries-e-arianos-2026-12-20</guid>
+<itunes:duration>02:41</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/2621982254969127/a3qxzxkn3io5hg47641pw0tn/capa-oficial-1400.jpg"/>
+</item>
+</channel>
+</rss>
