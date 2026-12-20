@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Touro &amp; Taurinos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/touro-e-taurinos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/touro-e-taurinos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Pisa firme, taurino! Touro &amp; Taurinos é o horóscopo do dia em podcast, feito pra quem constrói devagar, mas constrói pra durar. Todos os dias cedinho, às 5h, a Luna traz em cerca de 3 minutos a previsão de Touro para amor, trabalho, dinheiro, saúde e energia, com número e cor do dia e uma frase pra guardar. Roteiro original, entretenimento e autoconhecimento. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/1176424274793603/gn7rxh749ykggqtxel8tqydx/capa-oficial-1400.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/1176424274793603/gn7rxh749ykggqtxel8tqydx/capa-oficial-1400.jpg</url><title>Touro &amp; Taurinos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/touro-e-taurinos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Touro hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Horóscopo do dia de Touro para domingo, 20 de dezembro de 2026, com a Luna. Com a Lua no seu signo, o tema é conforto e presença: carinho sem controle, planejamento financeiro e segurança sem teimosia. Número do dia: 12. Cor do dia: verde-musgo. Frase do dia: constância também é uma forma bonita de coragem. Pisa firme: todo dia cedinho, às 5h, em Touro &amp; Taurinos. Referências dos temas: Click Vale do Ivaí, Portal do Signo e Spotted Maringá. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/1481288870204810/wqanire7663t09aqqdtntsc5/touro-hoje-2026-12-20.mp3" length="2619602" type="audio/mpeg"/>
+<guid isPermaLink="false">touro-e-taurinos-2026-12-20</guid>
+<itunes:duration>02:40</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/1176424274793603/gn7rxh749ykggqtxel8tqydx/capa-oficial-1400.jpg"/>
+</item>
+</channel>
+</rss>
