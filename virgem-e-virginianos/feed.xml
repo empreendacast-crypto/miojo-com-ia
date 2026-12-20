@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Virgem &amp; Virginianos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/virgem-e-virginianos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/virgem-e-virginianos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Respira e organiza, virginiano! Virgem &amp; Virginianos é o podcast de horóscopo do dia de Virgem, com a Luna. Todo dia cedinho, às 5h da manhã, em cerca de 3 minutos: energia geral do signo, amor e relacionamentos, o ponto profundo do dia, trabalho e dinheiro, saúde e energia, número da sorte, cor do dia e uma frase pra guardar e compartilhar. Roteiro original, entretenimento e autoconhecimento para virginianos e para quem ama um virginiano. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/1642352720447808/8kdgz1zo81yrmzpmhxprzk0o/capa-oficial-1400.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/1642352720447808/8kdgz1zo81yrmzpmhxprzk0o/capa-oficial-1400.jpg</url><title>Virgem &amp; Virginianos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/virgem-e-virginianos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Virgem hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Virgem hoje: horóscopo do dia 20/12/2026. Domingo com a Lua em Touro: ordem com leveza, gestos práticos no amor e domingo sem horário. Número do dia: 36. Cor do dia: verde-sálvia. Frase pra guardar: Ordem boa é a que deixa espaço pra viver. Neste episódio: energia geral, amor, o ponto profundo, trabalho e dinheiro, saúde e energia, número e cor. Referências dos temas: Portal do Signo, Spotted Maringá — Lua em Touro, AstroVibe. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/2265278801065147/yamvkigtn0kxnjemx99lhj7a/virgem-hoje-2026-12-20.mp3" length="3231295" type="audio/mpeg"/>
+<guid isPermaLink="false">virgem-e-virginianos-2026-12-20</guid>
+<itunes:duration>03:17</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/1642352720447808/8kdgz1zo81yrmzpmhxprzk0o/capa-oficial-1400.jpg"/>
+</item>
+</channel>
+</rss>
