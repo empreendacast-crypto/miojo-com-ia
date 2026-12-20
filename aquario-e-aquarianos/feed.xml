@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Aquário &amp; Aquarianos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/aquario-e-aquarianos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/aquario-e-aquarianos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Abre a antena, aquariano! Aquário &amp; Aquarianos é o horóscopo do dia em podcast, feito pra quem pensa diferente e não precisa pensar sozinho. Todos os dias cedinho, às 5h, a Luna traz em poucos minutos a previsão de Aquário para amor, trabalho, dinheiro, saúde e energia, com número e cor do dia e uma frase pra guardar. Roteiro original, entretenimento e autoconhecimento. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/1222123820388015/n4drf3bgs1b7acgsn43vwis2/capa-oficial.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/1222123820388015/n4drf3bgs1b7acgsn43vwis2/capa-oficial.jpg</url><title>Aquário &amp; Aquarianos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/aquario-e-aquarianos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Aquário hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Horóscopo do dia de Aquário para domingo, 20 de dezembro de 2026, com a Luna. Lua em Touro na área do lar mistura ideias originais com pé no chão: liberdade com presença no amor, criatividade em alta no trabalho, revisão dos gastos e energia recarregada em casa. Número do dia: 11. Cor do dia: azul-elétrico. Frase do dia: liberdade de verdade também sabe ficar. Abre a antena: todo dia cedinho, às 5h, em Aquário &amp; Aquarianos. Referências dos temas: AstroVibe, Meu Signo, Portal do Signo e Foco na Fofoca. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/1845681989872859/2va1i3s6micto64l98ngtjzw/aquario-hoje-2026-12-20.mp3" length="3144470" type="audio/mpeg"/>
+<guid isPermaLink="false">aquario-e-aquarianos-2026-12-20</guid>
+<itunes:duration>03:11</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/1222123820388015/n4drf3bgs1b7acgsn43vwis2/capa-oficial.jpg"/>
+</item>
+</channel>
+</rss>
