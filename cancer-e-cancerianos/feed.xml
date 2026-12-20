@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Câncer &amp; Cancerianos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/cancer-e-cancerianos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/cancer-e-cancerianos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Abre a concha, canceriano! Câncer &amp; Cancerianos é o horóscopo do dia em podcast, feito pra quem sente tudo, mas não precisa carregar tudo sozinho. Todos os dias cedinho, às 5h, a Luna traz em poucos minutos a previsão de Câncer para amor, trabalho, dinheiro, saúde e energia, com número e cor do dia e uma frase pra guardar. Roteiro original, entretenimento e autoconhecimento. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/1486365539643311/dvsu3w9fnrqxmxhyuumy04ye/capa-oficial.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/1486365539643311/dvsu3w9fnrqxmxhyuumy04ye/capa-oficial.jpg</url><title>Câncer &amp; Cancerianos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/cancer-e-cancerianos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Câncer hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Horóscopo do dia de Câncer para domingo, 20 de dezembro de 2026, com a Luna. Lua em Touro acende amizades e planos, pede reciprocidade no amor, limites com carinho, atenção aos gastos de celebração e descanso de verdade. Número do dia: 9. Cor do dia: azul-claro. Frase do dia: cuidar de quem você ama começa por não se abandonar. Abre a concha: todo dia cedinho, às 5h, em Câncer &amp; Cancerianos. Referências dos temas: Minha Tiragem, Portal do Signo e Click Vale do Ivaí. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/2672673379862252/kpw86mptl7arwuecl8zfbjpq/cancer-hoje-2026-12-20.mp3" length="3219280" type="audio/mpeg"/>
+<guid isPermaLink="false">cancer-e-cancerianos-2026-12-20</guid>
+<itunes:duration>03:16</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/1486365539643311/dvsu3w9fnrqxmxhyuumy04ye/capa-oficial.jpg"/>
+</item>
+</channel>
+</rss>
