@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Leão &amp; Leoninos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/leao-e-leoninos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/leao-e-leoninos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Acende a juba, leonino! Leão &amp; Leoninos é o podcast de horóscopo do dia de Leão, com a Luna. Todo dia cedinho, às 5h da manhã, em cerca de 3 minutos: energia geral do signo, amor e relacionamentos, o ponto profundo do dia, trabalho e dinheiro, saúde e energia, número da sorte, cor do dia e uma frase pra guardar e compartilhar. Roteiro original, entretenimento e autoconhecimento para leoninos e para quem ama um leonino. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/999375532950232/7h1krlzush53tjsja8ex4cy6/capa-oficial-1400.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/999375532950232/7h1krlzush53tjsja8ex4cy6/capa-oficial-1400.jpg</url><title>Leão &amp; Leoninos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/leao-e-leoninos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Leão hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Leão hoje: horóscopo do dia 20/12/2026. Domingo com a Lua em Touro: compartilhar o brilho, generosidade no amor e projetos que empolgam para 2027. Número do dia: 43. Cor do dia: âmbar. Frase pra guardar: Seu brilho cresce quando você ilumina sem apagar ninguém. Neste episódio: energia geral, amor, o ponto profundo, trabalho e dinheiro, saúde e energia, número e cor. Referências dos temas: Portal do Signo, Spotted Maringá — Lua em Touro, AstroVibe. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/2513999259007378/r17d96s0g747hukmaj7lilmg/leao-hoje-2026-12-20.mp3" length="3290869" type="audio/mpeg"/>
+<guid isPermaLink="false">leao-e-leoninos-2026-12-20</guid>
+<itunes:duration>03:21</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/999375532950232/7h1krlzush53tjsja8ex4cy6/capa-oficial-1400.jpg"/>
+</item>
+</channel>
+</rss>
