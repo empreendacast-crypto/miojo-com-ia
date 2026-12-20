@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+<title>Gêmeos &amp; Geminianos</title>
+<link>https://empreendacast-crypto.github.io/miojo-com-ia/gemeos-e-geminianos/</link>
+<atom:link href="https://empreendacast-crypto.github.io/miojo-com-ia/gemeos-e-geminianos/feed.xml" rel="self" type="application/rss+xml"/>
+<description>Abre as duas janelas, geminiano! Gêmeos &amp; Geminianos é o horóscopo do dia em podcast, feito pra quem pensa rápido, mas ganha ainda mais quando escuta devagar. Todos os dias cedinho, às 5h, a Luna traz em cerca de 3 minutos a previsão de Gêmeos para amor, trabalho, dinheiro, saúde e energia, com número e cor do dia e uma frase pra guardar. Roteiro original, entretenimento e autoconhecimento. Uma produção com Gustavo Passi.</description>
+<language>pt-BR</language>
+<itunes:author>Luna</itunes:author>
+<itunes:owner><itunes:name>Gustavo Passi</itunes:name><itunes:email>empreendacast@gmail.com</itunes:email></itunes:owner>
+<itunes:explicit>false</itunes:explicit>
+<itunes:image href="https://muse.ai/files/1206176182582159/975647962145443/qgyr5iso306pfnr6qo4d04fm/capa-oficial-1400.jpg"/>
+<image><url>https://muse.ai/files/1206176182582159/975647962145443/qgyr5iso306pfnr6qo4d04fm/capa-oficial-1400.jpg</url><title>Gêmeos &amp; Geminianos</title><link>https://empreendacast-crypto.github.io/miojo-com-ia/gemeos-e-geminianos/</link></image>
+<managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
+<itunes:category text="Society &amp; Culture"/>
+<itunes:category text="Health &amp; Fitness"><itunes:category text="Mental Health"/></itunes:category>
+<item>
+<title>Gêmeos hoje: horóscopo do dia 20/12/2026 | Amor, trabalho, dinheiro e energia</title>
+<description>Horóscopo do dia de Gêmeos para domingo, 20 de dezembro de 2026, com a Luna. Com a Lua em Touro, o tema é presença: sinceridade nas conversas, uma ideia levada até o fim, bolso atento e descanso mental. Número do dia: 17. Cor do dia: amarelo-mostarda. Frase do dia: escolha uma coisa só e leve até o fim, com calma. Abre as duas janelas: todo dia cedinho, às 5h, em Gêmeos &amp; Geminianos. Referências dos temas: Click Vale do Ivaí, Portal do Signo e Spotted Maringá. Roteiro original, entretenimento e autoconhecimento.</description>
+<pubDate>Sun, 20 Dec 2026 05:00:00 -0300</pubDate>
+<enclosure url="https://muse.ai/files/1206176182582159/2575496102961519/kje96jukfuikz68ch7p6kh0w/gemeos-hoje-2026-12-20.mp3" length="2527234" type="audio/mpeg"/>
+<guid isPermaLink="false">gemeos-e-geminianos-2026-12-20</guid>
+<itunes:duration>02:33</itunes:duration>
+<itunes:explicit>false</itunes:explicit>
+<itunes:season>1</itunes:season><itunes:episode>1</itunes:episode>
+<itunes:image href="https://muse.ai/files/1206176182582159/975647962145443/qgyr5iso306pfnr6qo4d04fm/capa-oficial-1400.jpg"/>
+</item>
+</channel>
+</rss>
