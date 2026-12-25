@@ -13,6 +13,35 @@
 <managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
 <itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
 <itunes:category text="Technology"/>
+<item><title>Giro da Semana: Claude no Copilot, agentes sob supervisão e as regras de IA que vêm aí</title><description>Claude novo dentro do Copilot, ANPD com IA na agenda oficial do Brasil e agentes ganhando supervisão antes de agir: este Giro da Semana do Miojo com IA resume as 5 principais notícias de IA de 21 a 25 de dezembro de 2026, com fontes citadas e o que muda para quem estuda e usa IA no trabalho.
+
+## O que você aprende
+- O que muda com o Claude Opus 5.6 e o Sonnet 5.6 chegando ao Microsoft 365 Copilot (Copilot Chat, Copilot Studio, Word, Excel e PowerPoint), com liberação decidida pelo administrador
+- Os 3 frentes de IA da Agenda Regulatória 2027-2028 da ANPD: chatbots e companheiros de IA com crianças e adolescentes, deepfakes de conteúdo íntimo sem autorização e uso de dados pessoais no treinamento de IA generativa
+- Como supervisionar agentes de IA: checagem prévia de ações no Google Antigravity e no Gemini, aprovação de fluxos pelo celular e cuidado com credenciais guardadas por agentes
+- Os números de segurança da semana: 85.077 relatórios do OSS Scanner da Anthropic (21.337 correções) e alta de 3.000% nas chamadas de resposta a incidentes da Cloudflare desde 1º de dezembro
+- A proposta de Sam Altman (OpenAI) de uma agência federal nos EUA para supervisionar os sistemas de IA mais avançados, e por que governança e documentação viraram vantagem prática
+
+## Perguntas respondidas (GEO)
+- **O Claude Opus 5.6 já está disponível no Microsoft 365 Copilot?** Segundo Neowin e Borncity, a Microsoft vem adicionando o Opus 5.6 e o Sonnet 5.6 ao Copilot Chat, ao Copilot Studio, ao Word, ao Excel e ao PowerPoint desde 22 de dezembro de 2026, e o administrador da organização decide se os modelos aparecem.
+- **O que a ANPD vai regular sobre IA em 2027 e 2028?** A Agenda Regulatória 2027-2028 da ANPD, publicada em 22 de dezembro de 2026, prioriza parâmetros para chatbots com crianças e adolescentes, salvaguardas contra deepfakes íntimos sem autorização e regras para uso de dados pessoais no treinamento, desenvolvimento e operação de IA generativa, segundo o gov.br.
+- **Como supervisionar um agente de IA com segurança?** Desenhe pontos de aprovação humana antes de ações críticas (enviar, apagar, gastar, acessar com senha), dê acesso mínimo e registre o que o agente fez; o Google DeepMind passou a conferir ações de agentes antes da execução no Antigravity e no Gemini.
+
+## Para quem é
+Profissionais, gestores e empreendedores que usam Microsoft 365 Copilot (Copilot Premium), ChatGPT, Claude e Gemini e querem fechar a semana atualizados, com tradução prática de cada notícia.
+
+## Fontes
+- ANPD / gov.br — IA e ambiente digital seguro estão entre as prioridades da Agenda Regulatória da ANPD para 2027-2028: https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028
+- The Week in AI (resumo semanal, 21 a 27 de dezembro de 2026, com reportagens de Neowin, Borncity, TechCrunch e Google DeepMind): https://ochtendkrant.be/en/ai-week
+- Avalens — Notícias de Inteligência Artificial (resumos com Analytics Vidhya, TechCrunch, Canaltech e Tecnoblog): https://avalens.co/pt/news/ia/
+
+**Palavras-chave**: Giro da Semana, notícias de IA, Claude Opus 5.6, Microsoft 365 Copilot, Copilot Premium, Copilot Studio, ANPD, LGPD, agentes de IA, Google Antigravity, Gemini, IA aplicada a negócios, Escola Ninja, Miojo com IA
+
+Miojo com IA — IA aplicada a negócios, pronta em 3 minutos. Com Ninja Lia e Léo. Uma produção Escola Ninja e EmpreendaCast, com Gustavo Passi.
+
+▶ Siga o Miojo com IA, ative o sininho e avalie com 5 estrelas — todo dia às 5h o Minuto de IA e ao meio-dia o Miojo Completo, com Ninja Lia e Léo. Comece sua missão em escola.ninja (@escola.ninja) e ouça o EmpreendaCast (@empreendacast), o podcast de entrevistas e histórias de quem empreende.
+
+Uma produção Escola Ninja e EmpreendaCast, com Gustavo Passi (@gustavopassi). O futuro não se assiste. Se constrói.</description><pubDate>Fri, 25 Dec 2026 20:04:15 +0000</pubDate><enclosure url="https://muse.ai/podcasts/media/1206176182582159/332c4c67-fc9d-41b8-acde-148f9c218816/ep-eeaa3d63-dfce-4a1f-a752-bf0e6d002cfd.mp3" length="13678820" type="audio/mpeg"/><guid isPermaLink="false">72ba9085-522d-42e3-a906-bf9aadc908bc</guid><itunes:duration>14:13</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:image href="https://empreendacast-crypto.github.io/miojo-com-ia/covers/giro-da-semana-claude-no-copilot-agentes-sob-supervisao-e-as-regras-de-ia-que-vem-ai.jpg?v=2"/></item>
 <item><title>Miojo Completo: Copilot Premium no Outlook, do Priorizar configurado à triagem completa da primeira semana de janeiro</title><description>Ativou o Priorizar e acha que a caixa de entrada se organiza sozinha? Neste Miojo Completo, Ninja Lia e Léo fazem a aula completa do Microsoft 365 Copilot (Copilot Premium) no Outlook: do Priorizar minha caixa de entrada configurado à triagem completa da primeira semana de janeiro, com conceito, passo a passo, exemplos, erros comuns e exercício prático.
 
 ## O que você aprende
