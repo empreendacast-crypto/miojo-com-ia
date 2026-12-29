@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
 <channel>
+  <itunes:new-feed-url>https://anchor.fm/s/11c087ed4/podcast/rss</itunes:new-feed-url>
 <title>Miojo com IA</title>
 <link>https://muse.ai/podcasts/feed/1206176182582159/332c4c67-fc9d-41b8-acde-148f9c218816</link>
 <description>IA aplicada a negócios, pronta em 3 minutos. O podcast de IA da Escola Ninja: todo dia, Ninja Lia e Léo trazem uma dica prática de Microsoft 365 Copilot (Copilot Premium) e agentes no Copilot Studio. Todo dia às 5h, o Minuto de IA (curto, até 5 minutos) com o tema do dia; ao meio-dia, o Miojo Completo aprofunda o mesmo tema. Às sextas às 17h, o Giro da Semana com as principais notícias de IA. Uma produção Escola Ninja e EmpreendaCast, com Gustavo Passi.</description>
