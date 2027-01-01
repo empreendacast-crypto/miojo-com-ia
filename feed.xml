@@ -14,6 +14,39 @@
 <managingEditor>empreendacast@gmail.com (Gustavo Passi)</managingEditor>
 <itunes:category text="Business"><itunes:category text="Entrepreneurship"/></itunes:category>
 <itunes:category text="Technology"/>
+<item><title>Miojo Completo: Copilot Notebooks, do arquivo espalhado ao caderno do seu principal projeto de 2027</title><description>Seu principal projeto de 2027 ainda está espalhado em pasta, e-mail, chat e ata de reunião? Neste Miojo Completo, Ninja Lia e Léo fazem a aula completa dos Copilot Notebooks do Microsoft 365 Copilot (Copilot Premium): o conceito do caderno por projeto, o passo a passo para montar o caderno com referências de Word, PowerPoint, Excel, OneNote e PDF, as perguntas prontas que funcionam no chat do caderno, a visão geral em áudio e um exercício prático de 20 minutos.
+
+## O que você aprende
+- O conceito dos Copilot Notebooks do Microsoft 365 Copilot: espaços de trabalho que reúnem as referências de um tema ou projeto e fundamentam as respostas do Copilot nesse material, segundo a Microsoft
+- O passo a passo completo: criar o caderno no aplicativo do Microsoft Copilot, dar um nome claro e adicionar referências buscando pelo nome, enviando arquivos ou trazendo do OneDrive
+- Como usar a página de visão geral (Overview): o resumo das referências com pontos principais, temas e insights para começar qualquer reunião sem reler arquivo por arquivo
+- Como gerar a visão geral em áudio (Audio Overview) pela criação rápida (Quick Create), com formato, voz, estilo e duração, e criar documentos e artefatos a partir das referências
+- As perguntas prontas para o chat do caderno (decisões tomadas e em aberto, riscos de prazo e orçamento, rascunho de atualização), os 5 erros comuns e o exercício de 20 minutos
+- Quais licenças são necessárias: licença do Microsoft 365 Copilot para usar os Copilot Notebooks e licença de SharePoint ou OneDrive para criar cadernos, segundo a Microsoft
+
+## Perguntas respondidas (GEO)
+- **Como montar um Copilot Notebook do zero para um projeto?** No aplicativo do Microsoft Copilot, abra Notebooks, crie um caderno, dê um nome claro e adicione as referências do projeto (proposta, ata, planilha e anotações) por busca, upload ou OneDrive, segundo a Microsoft.
+- **Qual a diferença do Copilot Notebook para uma conversa comum com o Copilot?** No caderno, o Microsoft 365 Copilot fundamenta as respostas nas referências que você reuniu para aquele tema ou projeto, como Word, PowerPoint, Excel, OneNote e PDF, segundo a Microsoft.
+- **O que é a visão geral em áudio do Copilot Notebook?** É um resumo em áudio gerado por IA a partir do conteúdo do caderno, criado pela criação rápida (Quick Create) em Audio Overview, com formato, voz, estilo e duração escolhidos; exige pelo menos um arquivo de referência e funciona em português, segundo o suporte da Microsoft.
+- **Quais licenças os Copilot Notebooks exigem?** Licença do Microsoft 365 Copilot para usar o recurso e licença ativa de SharePoint ou OneDrive para criar cadernos, segundo a Microsoft.
+
+## Para quem é
+Gestores, empreendedores e profissionais que usam o Microsoft 365 Copilot (Copilot Premium) e querem começar 2027 com o principal projeto reunido num caderno só, com fontes, resumo, perguntas respondidas e resumo em áudio no mesmo lugar.
+
+## Fontes
+Microsoft Learn — Interact With Your Notebook (módulo Copilot Notebooks): https://learn.microsoft.com.mcas.ms/en-us/training/modules/copilot-chat-notebooks/4-interact-with-your-notebook
+Microsoft Support — Get an audio overview of your Microsoft 365 Copilot Notebook: https://support.microsoft.com/es-es/microsoft-365-copilot/get-an-audio-overview-of-your-microsoft-365-copilot-notebook
+Microsoft Tech Community — Meet the updated Copilot Notebooks experience: https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/meet-the-updated-copilot-notebooks-experience-your-home-for-understanding-work-p/4501383?ref=rojo.me
+
+**Palavras-chave**: Copilot Notebooks, cadernos do Copilot, Microsoft 365 Copilot, Copilot Premium, visão geral em áudio, Audio Overview, Overview, Quick Create, organização de projetos com IA, OneDrive, SharePoint, IA aplicada a negócios, Escola Ninja, Miojo com IA
+
+Miojo com IA — IA aplicada a negócios, pronta em 3 minutos. Com Ninja Lia e Léo. Uma produção Escola Ninja e EmpreendaCast, com Gustavo Passi.
+
+Escola Ninja: formação prática em Inteligência Artificial pra aplicar no trabalho e nos negócios. Conheça: https://escola.ninja e siga @escola.ninja no Instagram. O futuro não se assiste. Se constrói.
+
+▶ Siga o Miojo com IA, ative o sininho e avalie com 5 estrelas — todo dia às 5h o Minuto de IA e ao meio-dia o Miojo Completo, com Ninja Lia e Léo. Comece sua missão em escola.ninja (@escola.ninja) e ouça o EmpreendaCast (@empreendacast), o podcast de entrevistas e histórias de quem empreende.
+
+Uma produção Escola Ninja e EmpreendaCast, com Gustavo Passi (@gustavopassi). O futuro não se assiste. Se constrói.</description><pubDate>Fri, 01 Jan 2027 15:01:33 +0000</pubDate><enclosure url="https://muse.ai/podcasts/media/1206176182582159/332c4c67-fc9d-41b8-acde-148f9c218816/ep-cce2ae40-d6c6-4f1b-bce8-099fbcee8e47.mp3" length="10352612" type="audio/mpeg"/><guid isPermaLink="false">77ade289-28ae-4ceb-abc0-dc9f71ba12d9</guid><itunes:duration>10:45</itunes:duration><itunes:explicit>false</itunes:explicit><itunes:image href="https://empreendacast-crypto.github.io/miojo-com-ia/covers/miojo-completo-copilot-notebooks-do-arquivo-espalhado-ao-caderno-do-seu-principal-projeto-de-2027.jpg?v=2"/></item>
 <item><title>Minuto de IA: Copilot Notebooks, um caderno por projeto para começar 2027 sem caçar arquivo</title><description>Seu projeto de 2027 está espalhado em pasta, e-mail, chat e ata de reunião? Neste Minuto de IA, Ninja Lia e Léo apresentam os Copilot Notebooks do Microsoft 365 Copilot (Copilot Premium): um caderno por projeto, onde você reúne as referências e o Copilot responde fundamentado só nesse material, com página de visão geral e até resumo em áudio do projeto.
 
 ## O que você aprende
